@@ -6,7 +6,7 @@ All files are in [`ports/`](https://github.com/Edx-X11/E_DX-Rose/tree/main/ports
 
 **Files:** [`ports/apps/discord`](https://github.com/Edx-X11/E_DX-Rose/tree/main/ports/apps/discord)
 
-Copy `EDX-Rose.theme.css` into your client mod's themes folder and turn it on. Covers the old and 2024+ Discord colour names.
+Copy `EDX-Rose.theme.css` into your client mod's themes folder and turn it on. Covers the old, 2024 and 2025 (visual refresh) colour names, on the Dark, Darker and Midnight themes, with a rose-glow background. The Spotify player (Vencord/Equicord **SpotifyControls**, or BetterDiscord SpotifyControls) becomes an E_DX card with a rose progress bar. To use your own picture, set `--edx-bg` at the top of the file to `url("...") center / cover fixed`.
 
 ## Firefox
 
