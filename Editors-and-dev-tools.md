@@ -12,7 +12,7 @@ Copy the folder to `~/.vscode/extensions/edx-rose`, restart, then Preferences: C
 
 **Files:** [`ports/editors/jetbrains`](https://github.com/Edx-X11/E_DX-Rose/tree/main/ports/editors/jetbrains)
 
-Settings → Editor → Color Scheme → ⚙ → Import Scheme → `EDX_Rose.icls`. Pair it with the Darcula UI.
+Settings → Editor → Color Scheme → ⚙ → Import Scheme → `EDX_Rose.icls`. Pair it with the Darcula UI (Rose Dawn: `EDX_Rose_Dawn.icls` with the Light UI).
 
 ## Vim / Neovim
 

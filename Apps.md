@@ -30,6 +30,6 @@ Copy the `EDXRose` folder to `spicetify config-dir`/Themes, then `spicetify conf
 
 **Files:** [`ports/apps/obsidian`](https://github.com/Edx-X11/E_DX-Rose/tree/main/ports/apps/obsidian)
 
-Copy the `EDX Rose` folder to `<vault>/.obsidian/themes/`, then Settings → Appearance → Themes → E_DX Rose (dark mode).
+Copy the `EDX Rose` folder to `<vault>/.obsidian/themes/`, then Settings → Appearance → Themes → E_DX Rose. It follows Obsidian's mode: dark is E_DX Rose, light is Rose Dawn.
 
 Something not working, or a missing app? [Open an issue](https://github.com/Edx-X11/E_DX-Rose/issues).

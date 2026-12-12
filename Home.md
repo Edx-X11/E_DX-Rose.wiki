@@ -4,7 +4,7 @@ A warm, dark rose palette: deep rose-black backgrounds, soft blush text and weat
 
 ![The palette](https://github.com/Edx-X11/E_DX-Rose/raw/main/ports/design/swatches.svg)
 
-E_DX Rose is one dark rose palette with ports for terminals, desktops, editors, design tools, game engines, phones and apps, so everything you use can match. It started as the theme of the EDX Live Weather apps and E_DX SCREEN TERMINAL PLUS.
+E_DX Rose is one dark rose palette, with a light version called Rose Dawn, and ports for terminals, desktops, editors, design tools, game engines, phones and apps, so everything you use can match. It started as the theme of the EDX Live Weather apps and E_DX SCREEN TERMINAL PLUS.
 
 **Quick links:** [the palette page](https://edx-x11.github.io/E_DX-Rose/) (click a colour to copy it) · [download everything](https://github.com/Edx-X11/E_DX-Rose/archive/refs/heads/main.zip) · [README](https://github.com/Edx-X11/E_DX-Rose#readme)
 
@@ -14,6 +14,7 @@ E_DX Rose is one dark rose palette with ports for terminals, desktops, editors, 
 |---|---|
 | [The Palette](The-Palette) | All 22 colours, the terminal colours, and what each one is for |
 | [Colour Roles](Colour-Roles) | Which colour to use for backgrounds, text, links, errors and so on |
+| [Rose Dawn](Rose-Dawn) | The light version: its colours, and where each port's light file is |
 | [Terminals](Terminals) | Install steps for Windows Terminal, Alacritty, Kitty, WezTerm and 7 more |
 | [Desktops](Desktops) | Install steps for KDE Plasma, GTK 4 / libadwaita, GTK 3, Windows 10 / 11 accent |
 | [Editors and dev tools](Editors-and-dev-tools) | Install steps for VS Code, JetBrains IDEs, Vim / Neovim, Sublime Text and 10 more |

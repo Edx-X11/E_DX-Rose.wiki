@@ -3,6 +3,7 @@
 - [Home](Home)
 - [The Palette](The-Palette)
 - [Colour Roles](Colour-Roles)
+- [Rose Dawn (light)](Rose-Dawn)
 
 **Ports**
 
