@@ -12,7 +12,7 @@ Copy `EDX-Rose.theme.css` into your client mod's themes folder and turn it on. C
 
 **Files:** [`ports/apps/firefox`](https://github.com/Edx-X11/E_DX-Rose/tree/main/ports/apps/firefox)
 
-`about:debugging` → This Firefox → Load Temporary Add-on → `manifest.json`. To keep it, zip the folder and sign it on addons.mozilla.org.
+Releases include `EDX-Rose-<version>-firefox.xpi`, signed by Mozilla when the repository has its add-ons key: open it in Firefox and click Add, and it stays installed. To try it without that: `about:debugging` → This Firefox → Load Temporary Add-on → `manifest.json`.
 
 ## Chrome, Edge, Brave, Vivaldi
 
