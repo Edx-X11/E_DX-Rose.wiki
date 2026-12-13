@@ -3,7 +3,7 @@
 ## The quickest way: CSS variables
 
 ```css
-@import url("https://edx-x11.github.io/E_DX-Rose/edx-rose.css");
+@import url("https://rose.etworks.xyz/edx-rose.css");
 
 body   { background: var(--edx-background); color: var(--edx-text); }
 .card  { background: var(--edx-surface); border: 1px solid var(--edx-border); border-top: 3px solid var(--edx-accent); }

@@ -1,6 +1,6 @@
 # The Palette
 
-Every colour has an id (used in code and ports), a name and a job. Click any colour on the [palette page](https://edx-x11.github.io/E_DX-Rose/) to copy it.
+Every colour has an id (used in code and ports), a name and a job. Click any colour on the [palette page](https://rose.etworks.xyz/) to copy it.
 
 ## Night
 

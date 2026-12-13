@@ -6,7 +6,7 @@ A warm, dark rose palette: deep rose-black backgrounds, soft blush text and weat
 
 E_DX Rose is one dark rose palette, with a light version called Rose Dawn, and ports for terminals, desktops, editors, design tools, game engines, phones and apps, so everything you use can match. It started as the theme of the EDX Live Weather apps and E_DX SCREEN TERMINAL PLUS.
 
-**Quick links:** [the palette page](https://edx-x11.github.io/E_DX-Rose/) (click a colour to copy it) · [download everything](https://github.com/Edx-X11/E_DX-Rose/archive/refs/heads/main.zip) · [README](https://github.com/Edx-X11/E_DX-Rose#readme)
+**Quick links:** [the palette page](https://rose.etworks.xyz/) (click a colour to copy it) · [download everything](https://github.com/Edx-X11/E_DX-Rose/archive/refs/heads/main.zip) · [README](https://github.com/Edx-X11/E_DX-Rose#readme)
 
 ## Pages
 

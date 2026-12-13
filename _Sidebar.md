@@ -17,4 +17,4 @@
 
 - [Using It in Your Own UI](Using-It-in-Your-Own-UI)
 - [Making a Port](Making-a-Port)
-- [Palette page](https://edx-x11.github.io/E_DX-Rose/)
+- [Palette page](https://rose.etworks.xyz/)
